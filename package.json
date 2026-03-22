@@ -1,0 +1,12 @@
+{
+  "name": "bp-base-images",
+  "version": "1.0.0",
+  "description": "Docker best practices - comparing base images for a Node.js app",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
